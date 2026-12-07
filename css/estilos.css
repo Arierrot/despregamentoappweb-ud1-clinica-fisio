@@ -1,12 +1,28 @@
-/* V2: estructura y jerarquía tipográfica. Los colores se ajustarán después. */
+/* V3: colores compartidos para la página y los botones. */
+:root {
+  --color-primario: #2e7d32;
+  --color-texto: #1f2933;
+  --color-fondo: #ffffff;
+  --color-superficie: #f1f5f1;
+  --color-superficie-clara: #f6fff5;
+  --color-borde: #d7e3d8;
+}
+
 * {
   box-sizing: border-box;
 }
 
+html {
+  background: var(--color-superficie);
+}
+
 body {
   max-width: 640px;
+  min-height: 100vh;
   margin: 0 auto;
   padding: 20px 16px 32px;
+  color: var(--color-texto);
+  background: var(--color-fondo);
   font-family: Inter, Arial, sans-serif;
   font-size: 16px;
   line-height: 1.5;
@@ -23,6 +39,7 @@ header {
 
 header h1 {
   margin: 0;
+  color: var(--color-primario);
   font-size: 20px;
   font-weight: 700;
   line-height: 1.3;
@@ -32,6 +49,20 @@ nav {
   display: flex;
   flex-wrap: wrap;
   gap: 8px 16px;
+}
+
+nav a {
+  color: var(--color-primario);
+}
+
+nav a:hover {
+  text-decoration-thickness: 2px;
+}
+
+nav a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--color-texto);
+  outline-offset: 3px;
 }
 
 main {
@@ -63,7 +94,15 @@ section[aria-labelledby="presentacion"] h2 {
 button {
   min-height: 44px;
   padding: 10px 16px;
+  border: 1px solid var(--color-primario);
+  border-radius: 8px;
+  color: var(--color-fondo);
+  background: var(--color-primario);
   font: inherit;
+}
+
+button:disabled {
+  cursor: not-allowed;
 }
 
 section[aria-labelledby="presentacion"] button {
@@ -81,9 +120,23 @@ section[aria-labelledby="presentacion"] button {
 #tratamientos li,
 #contacto p {
   padding: 12px 16px;
-  border: 1px solid #ccc;
+  border: 1px solid var(--color-borde);
   border-radius: 8px;
-  background: #f5f5f5;
+  background: var(--color-superficie);
+}
+
+#tratamientos li::before {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 10px;
+  border-radius: 2px;
+  background: var(--color-primario);
+  content: "";
+}
+
+#contacto p {
+  background: var(--color-superficie-clara);
 }
 
 #contacto p {
@@ -95,7 +148,7 @@ footer {
   gap: 12px;
   margin-top: 40px;
   padding-top: 20px;
-  border-top: 1px solid #ccc;
+  border-top: 1px solid var(--color-borde);
 }
 
 footer p {
