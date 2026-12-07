@@ -1,51 +1,54 @@
 <!doctype html>
 <html lang="es">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Clínica Fisio | Inicio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/estilos.css">
-</head>
-<body>
-  <header>
-    <h1>Clínica Fisio</h1>
-    <nav aria-label="Navegación principal">
-      <a href="#tratamientos">Tratamientos</a>
-      <a href="#contacto">Contacto</a>
-    </nav>
-  </header>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Clínica Fisio | Inicio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/estilos.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Clínica Fisio</h1>
+      <nav aria-label="Navegación principal">
+        <a href="#tratamientos">Tratamientos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
 
-  <main>
-    <section aria-labelledby="presentacion">
-      <h2 id="presentacion">Recupera tu movilidad</h2>
-      <p>Fisioterapia cerca de ti.</p>
+    <main>
+      <section aria-labelledby="presentacion">
+        <h2 id="presentacion">Recupera tu movilidad</h2>
+        <p>Fisioterapia cerca de ti.</p>
+        <button type="button" disabled>Pedir cita (próximamente)</button>
+      </section>
+
+      <section id="tratamientos" aria-labelledby="titulo-tratamientos">
+        <h2 id="titulo-tratamientos">Qué tratamos</h2>
+        <ul>
+          <li>Dolor de espalda</li>
+          <li>Rehabilitación de rodilla</li>
+          <li>Movilidad en mayores</li>
+        </ul>
+      </section>
+
+      <section id="contacto" aria-labelledby="titulo-contacto">
+        <h2 id="titulo-contacto">Dónde estamos</h2>
+        <p>Dirección de ejemplo: Calle Mayor, 17.</p>
+        <p>Horario de ejemplo: lunes a viernes, de 8:00 a 20:00.</p>
+        <p>Teléfono de ejemplo: 981 000 000.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Clínica Fisio · Proyecto de práctica.</p>
+      <p>La información de contacto es ficticia. Aviso legal pendiente.</p>
       <button type="button" disabled>Pedir cita (próximamente)</button>
-    </section>
-
-    <section id="tratamientos" aria-labelledby="titulo-tratamientos">
-      <h2 id="titulo-tratamientos">Qué tratamos</h2>
-      <ul>
-        <li>Dolor de espalda</li>
-        <li>Rehabilitación de rodilla</li>
-        <li>Movilidad en mayores</li>
-      </ul>
-    </section>
-
-    <section id="contacto" aria-labelledby="titulo-contacto">
-      <h2 id="titulo-contacto">Dónde estamos</h2>
-      <p>Dirección de ejemplo: Calle Mayor, 17.</p>
-      <p>Horario de ejemplo: lunes a viernes, de 9:00 a 20:00.</p>
-      <p>Teléfono de ejemplo: 981 000 000.</p>
-    </section>
-  </main>
-
-  <footer>
-    <p>Clínica Fisio · Proyecto de práctica.</p>
-    <p>La información de contacto es ficticia. Aviso legal pendiente.</p>
-    <button type="button" disabled>Pedir cita (próximamente)</button>
-  </footer>
-</body>
+    </footer>
+  </body>
 </html>
