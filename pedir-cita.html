@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clínica Fisio | Pedir cita</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <main>
+    <a href="index.html">← Volver a Inicio</a>
+    <section aria-labelledby="titulo-cita">
+      <h1 id="titulo-cita">Pedir cita</h1>
+      <p>Te llamaremos para confirmar el día y la hora.</p>
+
+      <form>
+        <label for="nombre">Nombre</label>
+        <input id="nombre" name="nombre" type="text" autocomplete="name" required placeholder="Escribe tu nombre">
+
+        <label for="telefono">Teléfono</label>
+        <input id="telefono" name="telefono" type="tel" autocomplete="tel" required placeholder="Escribe tu teléfono">
+
+        <label for="dia">Día preferido</label>
+        <input id="dia" name="dia" type="date" required>
+
+        <button type="submit" disabled>Solicitar cita (próximamente)</button>
+      </form>
+      <p>Esta página es una demostración. No se envían ni guardan datos.</p>
+    </section>
+  </main>
+</body>
+</html>
