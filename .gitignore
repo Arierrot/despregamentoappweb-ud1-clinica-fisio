@@ -1,0 +1,20 @@
+# Archivos del sistema y del editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
+
+# Dependencias y salidas generadas, si se usan más adelante
+node_modules/
+dist/
+coverage/
+
+# Configuración local y archivos temporales
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
