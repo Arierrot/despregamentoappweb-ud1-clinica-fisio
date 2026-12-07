@@ -60,7 +60,8 @@ nav a:hover {
 }
 
 nav a:focus-visible,
-button:focus-visible {
+button:focus-visible,
+.boton:focus-visible {
   outline: 3px solid var(--color-texto);
   outline-offset: 3px;
 }
@@ -91,7 +92,11 @@ section[aria-labelledby="presentacion"] h2 {
   line-height: 1.2;
 }
 
+.boton,
 button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   min-height: 44px;
   padding: 10px 16px;
   border: 1px solid var(--color-primario);
@@ -99,14 +104,40 @@ button {
   color: var(--color-fondo);
   background: var(--color-primario);
   font: inherit;
+  text-align: center;
+  text-decoration: none;
 }
 
 button:disabled {
   cursor: not-allowed;
 }
 
-section[aria-labelledby="presentacion"] button {
+section[aria-labelledby="presentacion"] .boton {
   width: 100%;
+}
+
+form {
+  display: grid;
+  gap: 8px;
+  margin: 24px 0;
+}
+
+form label:not(:first-child) {
+  margin-top: 8px;
+}
+
+form input {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid var(--color-borde);
+  border-radius: 8px;
+  background: var(--color-superficie);
+  font: inherit;
+}
+
+form button {
+  margin-top: 8px;
 }
 
 #tratamientos ul {
@@ -169,7 +200,7 @@ footer p {
     grid-column: 1;
   }
 
-  footer button {
+  footer .boton {
     grid-column: 2;
     grid-row: 1 / 3;
   }
