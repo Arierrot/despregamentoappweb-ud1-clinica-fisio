@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/citas.js" defer></script>
 </head>
 <body>
   <main>
@@ -16,7 +17,7 @@
       <h1 id="titulo-cita">Pedir cita</h1>
       <p>Te llamaremos para confirmar el día y la hora.</p>
 
-      <form>
+      <form id="formulario-cita">
         <label for="nombre">Nombre</label>
         <input id="nombre" name="nombre" type="text" autocomplete="name" required placeholder="Escribe tu nombre">
 
@@ -26,8 +27,9 @@
         <label for="dia">Día preferido</label>
         <input id="dia" name="dia" type="date" required>
 
-        <button type="submit" disabled>Solicitar cita (próximamente)</button>
+        <button type="submit">Simular solicitud</button>
       </form>
+      <p id="resultado-cita" role="status" hidden>Solicitud simulada. No se ha enviado ni guardado ningún dato.</p>
       <p>Esta página es una demostración. No se envían ni guardan datos.</p>
     </section>
   </main>
