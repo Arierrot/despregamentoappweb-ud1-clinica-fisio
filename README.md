@@ -1,4 +1,4 @@
-# Clínica Fisio
+Clínica Fisio
 
 Clínica Fisio es una web pequeña basada en un [prototipo que hice en Figma](https://www.figma.com/proto/XbE0eBCZscbISipDuxq6dW/Prototipo-cl%C3%ADnica-Pablo-Torreira?node-id=0-1&t=VlcmkYafIeIlGIsr-1). La preparé para practicar Git durante la UD1 de Despliegue de Aplicaciones Web.
 
